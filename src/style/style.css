@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@font-face {
+  font-family:"Vazir";
+  src: url('../assets/fonts/Vazir-Regular-FD.woff2');
+}
+body{
+  font-family: 'Vazir'
+}
+
+@layer base {
+  .food {
+    @apply bg-white rounded-lg flex justify-between py-4 px-4;
+  }
+
+  .detail {
+    @apply flex w-full gap-2;
+  }
+
+  .detail-image {
+    @apply w-16 h-16;
+  }
+
+  .col-detail {
+    @apply flex flex-col justify-center items-center gap-2;
+  }
+
+  .quantifier {
+    @apply flex w-full text-white text-center text-sm;
+  }
+
+  .plus-btn {
+    @apply bg-[#008191] rounded-r-sm w-5 h-5 text-white;
+  }
+
+  .count {
+    @apply bg-white w-5 h-5 text-black;
+  }
+
+  .minus-btn {
+    @apply bg-[#008191] rounded-l-sm w-5 h-5;
+  }
+
+  .detail-total {
+  }
+}
